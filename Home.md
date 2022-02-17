@@ -3,7 +3,7 @@
 
 This wiki contains setup instructions to both PYB pipelines:
 
-1. [Pipeline v2](Pipeline v2): setup with FS, ANTs and FSL.
+1. [Pipeline v2](Pipeline-v2): setup with FS, ANTs and FSL.
 
 2. [Pipeline v1](Pipeline-v1): setup with FS (and/or SPM).
 
