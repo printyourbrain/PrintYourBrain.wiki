@@ -10,3 +10,5 @@ This wiki contains setup instructions to both PYB pipelines:
 3. [Pipeline v3](Pipeline-v3): uses shell script, with FS, ANTs, and FSL.
 
 4. [Installation](Installation): contains software installation guides for manual installation of neuroimaging toolboxes.
+
+5. [Post-processing on Meshlab](Post-processing-on-Meshlab): getting files ready for 3D printing.
