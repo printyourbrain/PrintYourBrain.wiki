@@ -7,4 +7,6 @@ This wiki contains setup instructions to both PYB pipelines:
 
 2. [Pipeline v1](Pipeline-v1): setup with FS (and/or SPM).
 
-3. [Installation](Installation): contains software installation guides for manual installation of neuroimaging toolboxes.
+3. [Pipeline v3](Pipeline-v3): uses shell script, with FS, ANTs, and FSL.
+
+4. [Installation](Installation): contains software installation guides for manual installation of neuroimaging toolboxes.
