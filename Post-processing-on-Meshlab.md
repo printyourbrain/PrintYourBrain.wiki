@@ -1,5 +1,3 @@
-# Post-processing on Meshlab
-
 From the previous steps, you should have:
 * rh.stl
 * lh.stl
