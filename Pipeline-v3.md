@@ -8,18 +8,17 @@ You need to have these installed on your computer:
 
 
 ## Running pipeline
-1. Set freesurfer environment variable [[Mac](https://surfer.nmr.mgh.harvard.edu/fswiki/SetupConfiguration_Mac) / [Linux](https://surfer.nmr.mgh.harvard.edu/fswiki/SetupConfiguration_Linux)]
+1. Download `pyb.sh` and `config.sh` from [here](https://github.com/printyourbrain/PrintYourBrain/tree/main/scripts).
 
 2. Download a brain template for brain extraction on ANTs (available [here](https://figshare.com/articles/dataset/ANTs_ANTsR_Brain_Templates/915436)).
 
     You can experiment with different templates and see which works best for your data.
 
+3. Set up variables in `config.sh`.
 
-3. Download `pyb.sh` and `config.sh` from [here](https://github.com/printyourbrain/PrintYourBrain/tree/main/scripts).
+4. Open terminal. Set freesurfer environment variable [[Mac](https://surfer.nmr.mgh.harvard.edu/fswiki/SetupConfiguration_Mac) / [Linux](https://surfer.nmr.mgh.harvard.edu/fswiki/SetupConfiguration_Linux)]
 
-4. Set up variables in `config.sh`.
-
-5. Open terminal and go to the directory containing the scripts. Run pyb.sh
+5. Go to the directory containing the scripts. Run pyb.sh
 ```
 ./pyb.sh
 ```
